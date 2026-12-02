@@ -171,7 +171,7 @@ I don't start from scratch — I start from *someone else's* scratch. I fork pro
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy" title="Powered by github-profile-trophy">
-    <img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=DominatorStufs&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Dominator's trophy cabinet" width="100%"/>
+    <img src="https://github-trophies.vercel.app/?username=DominatorStufs&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Dominator's trophy cabinet" width="100%"/>
   </a>
 </p>
 
