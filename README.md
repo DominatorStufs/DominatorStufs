@@ -83,16 +83,22 @@ I don't start from scratch — I start from *someone else's* scratch. I fork pro
 
 <p align="center">
   <img src="https://img.shields.io/badge/YouTube_Music-Live-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music live" />
-  <img src="https://img.shields.io/badge/scrobbling-Last.fm-D51007?style=for-the-badge&logo=lastdotfm&logoColor=white" alt="scrobbling via Last.fm" />
+  <img src="https://img.shields.io/badge/scrobbling-ListenBrainz-3557A0?style=for-the-badge&logo=musicbrainz&logoColor=white" alt="scrobbling via ListenBrainz" />
 </p>
 
 <p align="center">
-  <a href="https://www.last.fm/user/DominatorStufs">
-    <img src="https://lastfm-recently-played.vercel.app/api?user=DominatorStufs&count=3&v=2" alt="Recently played on YouTube Music" width="400" />
+  <a href="https://listenbrainz.org/user/DominatorStufs">
+    <img src="https://music-widget.joncoulter.workers.dev/svg?user=DominatorStufs&mode=now&title=Now+Playing+on+YouTube+Music" alt="Now playing on YouTube Music" width="400" />
   </a>
 </p>
 
-<p align="center"><sub>Every song I play on YouTube Music lands here live — bridged through Last.fm scrobbling 🎵</sub></p>
+<p align="center">
+  <a href="https://listenbrainz.org/user/DominatorStufs">
+    <img src="https://music-widget.joncoulter.workers.dev/svg?user=DominatorStufs&title=Recently+Played+on+YouTube+Music&limit=3" alt="Recently played on YouTube Music" width="400" />
+  </a>
+</p>
+
+<p align="center"><sub>Every song I play on YouTube Music lands here live — bridged through ListenBrainz scrobbling 🎵</sub></p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:1A1A2E&height=3&width=100%" width="100%" alt="divider"/>
