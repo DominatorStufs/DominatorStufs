@@ -88,13 +88,13 @@ I don't start from scratch — I start from *someone else's* scratch. I fork pro
 
 <p align="center">
   <a href="https://listenbrainz.org/user/DominatorStufs">
-    <img src="https://music-widget.joncoulter.workers.dev/svg?user=DominatorStufs&mode=now&title=Now+Playing+on+YouTube+Music" alt="Now playing on YouTube Music" width="400" />
+    <img src="https://lastfm-github-profile.vercel.app/api?user=DominatorStufs&source=listenbrainz&mode=now&bg=1A1A2E&accent=0e75b6&width=430" alt="Now playing — live from ListenBrainz" width="430" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://listenbrainz.org/user/DominatorStufs">
-    <img src="https://music-widget.joncoulter.workers.dev/svg?user=DominatorStufs&title=Recently+Played+on+YouTube+Music&limit=3" alt="Recently played on YouTube Music" width="400" />
+    <img src="https://lastfm-github-profile.vercel.app/api?user=DominatorStufs&source=listenbrainz&mode=history&limit=3&bg=1A1A2E&accent=0e75b6&width=430" alt="Recently played on YouTube Music" width="430" />
   </a>
 </p>
 
