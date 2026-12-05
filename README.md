@@ -82,19 +82,19 @@ I don't start from scratch — I start from *someone else's* scratch. I fork pro
 </h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/YouTube_Music-Live-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music live" />
-  <img src="https://img.shields.io/badge/scrobbling-ListenBrainz-3557A0?style=for-the-badge&logo=musicbrainz&logoColor=white" alt="scrobbling via ListenBrainz" />
+  <img src="https://img.shields.io/badge/YouTube_Music-Live-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white&labelColor=212121" alt="YouTube Music live" />
+  <img src="https://img.shields.io/badge/scrobbling-ListenBrainz-FF0000?style=for-the-badge&logo=musicbrainz&logoColor=white&labelColor=212121" alt="scrobbling via ListenBrainz" />
 </p>
 
 <p align="center">
   <a href="https://listenbrainz.org/user/DominatorStufs">
-    <img src="https://lastfm-github-profile.vercel.app/api?user=DominatorStufs&source=listenbrainz&mode=now&bg=1A1A2E&accent=0e75b6&width=430" alt="Now playing — live from ListenBrainz" width="430" />
+    <img src="https://lastfm-github-profile.vercel.app/api?user=DominatorStufs&source=listenbrainz&mode=now&bg=0F0F0F&accent=FF0000&width=430" alt="Now playing — live from ListenBrainz" width="430" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://listenbrainz.org/user/DominatorStufs">
-    <img src="https://lastfm-github-profile.vercel.app/api?user=DominatorStufs&source=listenbrainz&mode=history&limit=3&bg=1A1A2E&accent=0e75b6&width=430" alt="Recently played on YouTube Music" width="430" />
+    <img src="https://lastfm-github-profile.vercel.app/api?user=DominatorStufs&source=listenbrainz&mode=history&limit=3&bg=0F0F0F&accent=FF0000&width=430" alt="Recently played on YouTube Music" width="430" />
   </a>
 </p>
 
