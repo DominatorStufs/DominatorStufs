@@ -100,10 +100,6 @@ I don't start from scratch — I start from *someone else's* scratch. I fork pro
 
 <p align="center"><sub>Every song I play on YouTube Music lands here live — bridged through ListenBrainz scrobbling 🎵</sub></p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:1A1A2E&height=3&width=100%" width="100%" alt="divider"/>
-</div>
-
 <!-- ═══════════════════ FORK → SHIP ═══════════════════ -->
 <h2 align="center">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="rocket"/> Fork → Learn → Ship
